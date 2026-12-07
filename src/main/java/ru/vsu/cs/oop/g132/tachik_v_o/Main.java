@@ -1,5 +1,7 @@
 package ru.vsu.cs.oop.g132.tachik_v_o;
-
+import ru.vsu.cs.oop.g132.tachik_v_o.GalleryOptimizer;
+import  ru.vsu.cs.oop.g132.tachik_v_o.PhotoInfo;
+import ru.vsu.cs.oop.g132.tachik_v_o.PhotoMetaReader;
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
