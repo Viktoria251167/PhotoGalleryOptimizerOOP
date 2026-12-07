@@ -7,21 +7,21 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         GalleryOptimizer optimizer = new GalleryOptimizer();
 
-        System.out.println("=== Оптимизатор галереи фотографий ===");
+        System.out.println("=== Photo Gallery Optimizer ===");
 
-        System.out.print("Введите путь к папке с фото: ");
+        System.out.print("Enter the path to the folder with photos: ");
         String source = scanner.nextLine().trim();
 
-        System.out.print("Введите путь к папке, куда раскладывать: ");
+        System.out.print("Enter the path to the folder where to put it: ");
         String target = scanner.nextLine().trim();
 
-        System.out.print("Удалять одинаковые фото? (true/false): ");
+        System.out.print("Delete duplicate photos? (true/false): ");
         boolean deleteDup = scanner.nextBoolean();
 
         try {
             optimizer.optimize(source, target, deleteDup);
         } catch (Exception e) {
-            System.out.println("Ошибка: " + e.getMessage());
+            System.out.println("Error: " + e.getMessage());
         }
     }
 }
